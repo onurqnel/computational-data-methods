@@ -2,8 +2,6 @@
 
 Ten hands-on Python labs covering the core of an entry-level data/software toolkit: algorithm analysis, numerical pitfalls, testing, classic machine learning (classification and clustering), NLP, image processing and visualization.
 
-Built individually for **COIS1400** (Trent University, Winter 2025, Dr. Sabine McConnell). Every lab is a small, runnable script with the reasoning written next to the code, and the repo is organized so that each topic can be run on its own.
-
 ## What this shows
 
 | Skill | Evidence in this repo |
